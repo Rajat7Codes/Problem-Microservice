@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: Problem Microservice
+
+  datasource:
+    url: jdbc:postgresql://localhost:4321/problem-ms
+    username: postgres
+    password: root
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update   # Phase 2 only
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+        jdbc:
+          lob:
+            non_contextual_creation: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+  sql:
+    init:
+      mode: never
+
+server:
+  port: 8080
+
+gemini:
+  api:
+    key: AIzaSyBN_2M1mV8Ev8iu3rN360N9R0RVYVv5y0A
